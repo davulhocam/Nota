@@ -302,7 +302,7 @@ try{ensureAc()}catch(e){}
 (function(){const mb=$("mb"),mp=$("mp"),u=()=>setTimeout(()=>{const a=$("cn").checked||+$("sw").value>0||!!SK;mb.classList.toggle("on",a);mb.textContent="Daha fazla "+(mp.hidden?"▾":"▴")},0);
 $("sr").onchange=e=>{SR=e.target.checked?1:0;draw()};mb.onclick=()=>{mp.hidden=!mp.hidden;u()};["cn","sw","stp","sk"].forEach(k=>{$(k).addEventListener("input",u);$(k).addEventListener("click",u)});u()})();
 </script><script>
-(function(){function s(){try{parent.postMessage({davulhocamHeight:document.documentElement.scrollHeight},"*")}catch(e){}}
+(function(){function s(){try{parent.postMessage({davulhocamHeight:Math.ceil(document.body.getBoundingClientRect().height)},"*")}catch(e){}}
 addEventListener("load",s);addEventListener("resize",s);setTimeout(s,800);
 if(window.ResizeObserver)new ResizeObserver(s).observe(document.body);})();
 </script>
